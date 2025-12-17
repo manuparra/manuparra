@@ -1,6 +1,4 @@
-## Hi folks 👋 !
-
-# 👋 Hi, I’m Manuel Parra
+## Hi folks 👋! I’m Manuel Parra
 
 I’m a **Postdoctoral Researcher** at the **Instituto de Astrofísica de Andalucía (IAA-CSIC)**, working at the intersection of  
 **radio astronomy, data-intensive science, cloud computing, and semantic technologies**.
