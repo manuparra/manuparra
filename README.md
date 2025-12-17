@@ -1,3 +1,5 @@
+<img width="1503" height="449" alt="imagen" src="https://github.com/user-attachments/assets/9ec32b54-1ba2-4265-8036-4668d5cab20e" />
+
 ## Hi folks 👋! I’m Manuel Parra
 
 I’m a **Postdoctoral Researcher** at the **Instituto de Astrofísica de Andalucía (IAA-CSIC)**, working at the intersection of  
